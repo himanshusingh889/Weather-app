@@ -1,0 +1,53 @@
+body {
+   margin: 0;
+  font-family: sans-serif;
+  height: 100vh;
+  background-image: url("./43289.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Style the weather card */
+.weather-card {
+  background: rgba(255, 255, 255, 0.8);  
+  padding: 20px;
+  border-radius: 12px;
+  max-width 90%;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Style the input field */
+.weather-card input {
+  width: 80%;
+  padding: 1.25rem;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+/* Style the search button */
+.weather-card button {
+  padding: 8px 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Style the weather information */
+.weather-card img {
+  width: 80px;
+  margin-top: 10px;
+}
+
+.weather-card p {
+  margin: 5px 0;
+}
+
+/* Style the error message */
+.error {
+  color: red;
+  margin-top: 8px;
+}
